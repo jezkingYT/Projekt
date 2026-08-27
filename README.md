@@ -16,7 +16,6 @@ Osobní stránka o oblíbených hrách (GTA V, Marvel Rivals, Valorant, osu!).
 ```text
 /
 ├── index.html        # Hlavní HTML5 dokument s integrovaným CSS a JS
-├── og-image.jpg      # Náhledový obrázek pro Open Graph / sociální sítě
 ├── sitemap.xml       # Soubor mapy stránek pro vyhledávače
 └── README.md         # Dokumentace projektu
 ```
