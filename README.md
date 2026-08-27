@@ -135,7 +135,7 @@ Pro lokální spuštění projektu:
 1. Klonujte repozitář:
 
    ```bash
-   git clone https://github.com/tvoje-jmeno/nazev-repozitare.git
+   git clone https://github.com/jezkingyt/Projekt.git
    ```
 
 2. Otevřete složku ve **Visual Studio Code**.
